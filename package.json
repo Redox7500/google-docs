@@ -1,8 +1,8 @@
 {
-  "name": "vercel-proxy",
-  "version": "1.0.0",
-  "dependencies": {
-    "cheerio": "^1.0.0-rc.12",
-    "node-fetch": "^2.6.12"
-  }
+	"name":"vercel-proxy",
+	"version":"1.0.0",
+	"dependencies":{
+		"cheerio":"^1.0.0-rc.12",
+		"node-fetch":"^2.6.12"
+	}
 }

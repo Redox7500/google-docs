@@ -1,11 +1,13 @@
-body {
-  font-family: sans-serif;
-  margin: 20px;
+body
+{
+	font-family:sans-serif;
+	margin:20px;
 }
 
-.external-box {
-  border: 2px dashed #999;
-  padding: 20px;
-  margin-top: 20px;
-  background: #f9f9f9;
+.external-box
+{
+	border:2px dashed #999;
+	padding:20px;
+	margin-top:20px;
+	background:#f9f9f9;
 }
